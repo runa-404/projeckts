@@ -1,5 +1,4 @@
 import random
-import tkinter as tk
 import keyboard
 import customtkinter as ctk
 
@@ -159,4 +158,5 @@ root.bind("<Escape>", exit_app)
 
 
 #mainloop
+
 root.mainloop()
